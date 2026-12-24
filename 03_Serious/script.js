@@ -139,3 +139,50 @@
 // }
 
 
+
+
+// // @SORT
+// 7. Bubble sort
+
+
+// for(let i = 0; i < arr.length-1; i++){
+//   for(let j = 0; j < arr.length - 1 - i; j++){
+//     if(arr[j] > arr[j + 1]){
+//       let temp = arr[j]
+//       arr[j] = arr[j + 1]
+//       arr[j + 1] = temp
+//     }
+//   }
+// }
+
+// console.log(arr)
+
+
+
+
+
+
+
+
+
+
+// 8. Selection sort
+
+// let arr = [5, 1, 8, 10, 7, 12]
+
+
+// for(let i = 0; i < arr.length-1; i++){
+//   let min = i
+//   for(let j = i +1; j < arr.length; j++){
+//     if(arr[j] < arr[min]){
+//       min = j
+//     }
+//   }
+//   if(min !== i){
+//     let temp = arr[min]
+//     arr[min] = arr[i]
+//     arr[i] = temp
+//   }
+// }
+
+// console.log(arr)
