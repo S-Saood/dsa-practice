@@ -21,6 +21,7 @@
 
 
 
+
 // 2. Remove duplicates
 
 // let arr = [1, 2, 0, 1, 4, 1, 8, 0, 5, 0, 0]
@@ -33,6 +34,11 @@
 //   }
 // }
 // console.log(newArr)
+
+
+
+
+
 
 
 
@@ -65,6 +71,9 @@
 
 
 
+
+
+
 // 4. Put all negative numbres in left
 
 // let arr = [1, -3, 6, 8, -4, 1, 7]
@@ -81,6 +90,8 @@
 // }
 
 // console.log(arr)
+
+
 
 
 
@@ -116,10 +127,11 @@
 
 
 
+
 // 6. Binary search
 
 // let arr = [1, 2, 3, 4, 5, 6, 7]
-// let target = 2
+// let target = 6
 
 // let start = 0
 // let end = arr.length - 1
@@ -141,11 +153,17 @@
 
 
 
+
+
+
+
 // // @SORT
 // 7. Bubble sort
 
+// let arr = [9, 2, 1, 4, 3, 6, 7]
 
-// for(let i = 0; i < arr.length-1; i++){
+
+// for(let i = 0; i < arr.length; i++){
 //   for(let j = 0; j < arr.length - 1 - i; j++){
 //     if(arr[j] > arr[j + 1]){
 //       let temp = arr[j]
@@ -156,6 +174,7 @@
 // }
 
 // console.log(arr)
+
 
 
 
@@ -186,3 +205,32 @@
 // }
 
 // console.log(arr)
+
+
+
+
+
+
+
+
+
+// 2-D array
+
+// 1572. Matrix Diagonal Sum
+
+// let arr = [
+//   [1, 2, 3], 
+//   [4, 5, 6], 
+//   [7, 8, 9]
+// ]
+
+// let left = 0
+// let right = 0
+
+// for(let i = 0; i < arr.length; i++){
+//   left += arr[i][i] 
+//   right += arr[i][arr.length-1-i]
+// }
+
+// console.log(right + left)
+
