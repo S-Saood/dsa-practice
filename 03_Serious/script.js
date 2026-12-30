@@ -234,3 +234,133 @@
 
 // console.log(right + left)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// @ Hasing
+// 1. set
+
+// let set = new Set()
+
+// set.add(10)  //add method
+// set.add(20)
+
+
+// set.delete(30)  //delelte method
+
+// console.log(set.has(100)) //is exists or not
+
+// console.log(set.size)  //szie
+
+
+
+
+
+
+
+
+
+
+// remove duplicate values
+
+// let arr = [1, 2, 3, 2, 3, 4, 7]
+// let set = new Set()
+
+// for(let i = 0; i < arr.length; i++){
+//   set.add(arr[i])
+// }
+
+// console.log(set)
+
+
+
+
+
+
+
+
+
+
+//if any value is one return it
+// let arr = [1, 2, 2, 3, 4, 1, 3,  5, 5]
+
+// let set = new Set()
+
+// for(let i = 0; i < arr.length; i++){
+//   if(set.has(arr[i])){
+//     set.delete(arr[i])
+//   } else {
+//     set.add(arr[i])
+//   }
+// }
+// console.log(set)
+
+
+
+
+
+
+
+
+
+
+
+
+
+// 771 leetcode : jewels, stone
+
+let jewels = "AB";
+let stones = "ABACDB";
+
+let count = 0
+
+
+// for(let i = 0; i < stones.length; i++){
+//   if(jewels.includes(stones[i])){
+//     count++
+//   }
+// }
+// console.log(count)
+
+
+
+
+
+
+// for(let i = 0; i < stones.length; i++){
+//   for(let j = 0; j < jewels.length; j++){
+//     if(stones[i] === jewels[j]){
+//       count++
+//       break
+//     }
+//   }
+// }
+
+// console.log(count)
+
+
+
+
+// let jewelsSet = new Set(jewels)
+
+// for(let stone of stones){
+//   if(jewelsSet.has(stone)){
+//     count++
+//   }
+// }
+
+
+
